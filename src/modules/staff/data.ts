@@ -17,9 +17,9 @@ export const ROLE_LABEL: Record<GymRole, string> = {
 }
 
 export const STAFF: StaffRow[] = [
-  { id: '1', name: 'Mina Herath', initials: 'MH', email: 'mina@aelinfitness.lk', role: 'owner', isActive: true },
-  { id: '2', name: 'Omar Rahim', initials: 'OR', email: 'omar@aelinfitness.lk', role: 'manager', isActive: true },
-  { id: '3', name: 'Lena Costa', initials: 'LC', email: 'lena@aelinfitness.lk', role: 'trainer', isActive: true },
-  { id: '4', name: 'Ave Wickrama', initials: 'AW', email: 'ave@aelinfitness.lk', role: 'trainer', isActive: true },
-  { id: '5', name: 'Sachi Jayasuriya', initials: 'SJ', email: 'sachi@aelinfitness.lk', role: 'receptionist', isActive: false },
+  { id: '1', name: 'Sanduni Rajapaksha', initials: 'SR', email: 'sanduni@aelinfitness.lk', role: 'owner', isActive: true },
+  { id: '2', name: 'Nuwan Karunaratne', initials: 'NK', email: 'nuwan@aelinfitness.lk', role: 'manager', isActive: true },
+  { id: '3', name: 'Dilani Abeywickrama', initials: 'DA', email: 'dilani@aelinfitness.lk', role: 'trainer', isActive: true },
+  { id: '4', name: 'Chathura Wijesinghe', initials: 'CW', email: 'chathura@aelinfitness.lk', role: 'trainer', isActive: true },
+  { id: '5', name: 'Hiruni Gunasekara', initials: 'HG', email: 'hiruni@aelinfitness.lk', role: 'receptionist', isActive: false },
 ]

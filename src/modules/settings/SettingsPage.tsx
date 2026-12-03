@@ -16,7 +16,7 @@ export default function SettingsPage() {
           <p className="text-sm font-medium text-heading">Gym profile</p>
           <p className="text-xs text-body-muted">CFG-01 · Name, logo, contact</p>
           <div className="mt-4 flex flex-col gap-4">
-            <SettingsField label="Gym name" value="Aelin Fitness Studio" />
+            <SettingsField label="Gym name" value="Aelin Fitness Matara" />
             <SettingsField label="Phone" value="+94 71 771 7554" />
             <SettingsField label="Email" value="hello@aelinfitness.lk" />
             <SettingsField label="Address" value="No.03, Awariyawatta, Pamburana, Matara" />

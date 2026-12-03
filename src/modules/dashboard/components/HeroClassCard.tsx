@@ -1,5 +1,5 @@
 export default function HeroClassCard() {
-  const avatars = ['AK', 'JS', 'RT']
+  const avatars = ['NP', 'KJ', 'DF']
 
   return (
     <div className="relative overflow-hidden rounded-2xl bg-brand p-6 text-brand-foreground">
@@ -13,7 +13,7 @@ export default function HeroClassCard() {
         <div>
           <h2 className="text-3xl font-semibold">Power flow yoga</h2>
           <p className="mt-2 text-sm text-white/70">
-            60 min · Studio B · with Coach Lena
+            60 min · Matara Main · with Coach Dilani
           </p>
 
           <div className="mt-6 flex items-center gap-3">

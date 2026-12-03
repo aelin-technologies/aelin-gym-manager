@@ -3,14 +3,14 @@ const SCHEDULE = [
     time: '07:30',
     period: 'AM',
     title: 'Power Flow Yoga',
-    sub: 'Coach Lena',
+    sub: 'Coach Dilani',
     status: 'Live',
   },
   {
     time: '09:00',
     period: 'AM',
     title: 'Strength Lab',
-    sub: 'Coach Omar · Floor 1',
+    sub: 'Coach Omal · Matara Main',
     status: '6 left',
   },
   {
@@ -24,7 +24,7 @@ const SCHEDULE = [
     time: '18:30',
     period: 'PM',
     title: 'Mobility Reset',
-    sub: 'Coach Ave · Studio B',
+    sub: 'Coach Chathura · Akuressa Branch',
     status: '12 left',
   },
 ]

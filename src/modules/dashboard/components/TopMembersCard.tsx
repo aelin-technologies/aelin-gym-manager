@@ -1,7 +1,7 @@
 const MEMBERS = [
-  { rank: '01', initials: 'AK', name: 'Amara Kent', sub: 'Unlimited', sessions: 28 },
-  { rank: '02', initials: 'JS', name: 'Jonas Sato', sub: '10-class pack', sessions: 24 },
-  { rank: '03', initials: 'RT', name: 'Rosa Torres', sub: 'Unlimited', sessions: 21 },
+  { rank: '01', initials: 'NP', name: 'Nadeeshani Perera', sub: 'Unlimited', sessions: 28 },
+  { rank: '02', initials: 'KJ', name: 'Kasun Jayawardena', sub: '10-class pack', sessions: 24 },
+  { rank: '03', initials: 'DF', name: 'Dilsara Fernando', sub: 'Unlimited', sessions: 21 },
 ]
 
 export default function TopMembersCard() {
